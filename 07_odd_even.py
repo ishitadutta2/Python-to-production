@@ -1,0 +1,8 @@
+#Check whether a number is even or odd.
+
+n = int(input("Enter a number: "))
+
+if (n%2)==0:
+    print("The number is EVEN!!!")
+else:
+    print("The number is ODD!!!")
